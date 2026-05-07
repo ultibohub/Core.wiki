@@ -65,6 +65,9 @@ See what Ultibo can do by installing and running the demo image, or if
 you don’t have a Raspberry Pi you can watch a video of the demo on
 [YouTube](https://youtu.be/GF9Xbf3mbf4).
 
+[[Frequently Asked Questions|FAQs]] -
+Answers to some of the most frequently asked questions about Ultibo.
+
 ### Architecture and Design
 
 ------------------------------------------------------------------------
