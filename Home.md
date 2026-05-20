@@ -100,6 +100,8 @@ core functionality and support for specific hardware and protocols.
   
 [Unit Reference](https://ultibo.org/wiki/Unit_Reference) - Complete API reference for all Ultibo core units.
 
+[C/C++ API Reference](https://ultibo.org/documentation/api/) - Complete C/C++ API reference for Ultibo Core.
+
 [[Environment Variables|Environment-Variables]] - Details of all
 environment variables that can be passed on the command line.
 
