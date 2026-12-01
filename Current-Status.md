@@ -20,8 +20,8 @@ tables below applies to all supported platforms.
 |----|----|----|
 | Raspberry Pi firmware (All models) | Revision 6419E8C8 (6419E6D8 Pi 4B/400/CM4) (18 April 2023) | Commit ID [5c276f55a4b21345cd4d6200a504ee991851ff7a](https://github.com/raspberrypi/firmware/tree/5c276f55a4b21345cd4d6200a504ee991851ff7a/boot) |
 | Raspberry Pi (Cypress) wireless firmware | 11 March 2025 | Commit ID [c9d3ae6584ab79d19a4f94ccf701e888f9f87a53](https://github.com/RPi-Distro/firmware-nonfree/tree/c9d3ae6584ab79d19a4f94ccf701e888f9f87a53/debian/config/brcm80211) |
-| GNU Toolchain (arm) | Release 13.3.Rel1 (4 July 2024) | arm-none-eabi [Downloads (Win64 i686 / Linux x86_64 / macOS x86_64)](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) |
-| GNU Toolchain (aarch64) | Release 13.3.Rel1 (4 July 2024) | aarch64-none-elf [Downloads (Win64 i686 / Linux x86_64 / macOS x86_64)](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) |
+| GNU Toolchain (arm) | Release 13.3.Rel1 (4 July 2024) | arm-none-eabi [Downloads (Win64 i686 / Linux x86_64 / macOS x86_64)](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/13.3.rel1) |
+| GNU Toolchain (aarch64) | Release 13.3.Rel1 (4 July 2024) | aarch64-none-elf [Downloads (Win64 i686 / Linux x86_64 / macOS x86_64)](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/13.3.rel1) |
 | QEMU | 8.2.0 (25 December 2023) |  |
 
 The versions shown here are the latest that have been tested and
