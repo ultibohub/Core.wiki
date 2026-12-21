@@ -4,10 +4,10 @@
 
 | Component | Version                                      |
 |-----------|----------------------------------------------|
-| Core      | 2.6.197 (7 December 2026) (Beetroot release) |
-| FPC       | Stable 3.2.2 (Fixes 3.2.5 / Main 3.3.1)      |
+| Core      | 2.7.001 (21 December 2026) (Beetroot release)|
+| FPC       | Stable 3.2.4 (Fixes 3.2.5 / Main 3.3.1)      |
 | Lazarus   | Stable 4.8U (Fixes 4.9U / Main 5.99U)        |
-| C/C++ API | 1.0.132 (21 May 2026)                    |
+| C/C++ API | 1.0.132 (21 May 2026)                        |
 
 Please note: Unless otherwise stated the information contained in the
 tables below applies to all supported platforms.
