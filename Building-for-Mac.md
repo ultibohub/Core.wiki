@@ -7,7 +7,7 @@ Note that there is some additional information in [this post](https://ultibo.org
 reports that starting with FPC 3.0.2 is not supported on later MacOS
 version. The problems related to building the Ultibo edition of FPC with
 later FPC releases have now been resolved and starting with the current
-official version of FPC (3.2.2 as of now) should work correctly.
+official version of FPC (3.2.4 as of now) should work correctly.
 
 There are also some old instructions for building both FPC and the
 Ultibo RTL posted in the Lazarus

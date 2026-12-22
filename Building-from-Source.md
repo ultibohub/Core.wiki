@@ -27,7 +27,7 @@ The folder structure of the repository is exactly the same as what is
 used by the Ultibo core installation so you can simply unzip the
 downloaded file and copy it over the top of what was installed. The
 repository starts at the `source` folder, if you look at your
-installation you will find the same folder at `C:\Ultibo\Core\fpc\3.2.2`
+installation you will find the same folder at `C:\Ultibo\Core\fpc\3.2.4`
 so all you need to do is copy the contents of the zip to this folder and
 it will overwrite the current version with the new one.
 
@@ -76,12 +76,12 @@ compiler for your platform if required.
 Once you have the sources installed, open a command prompt and change to
 the directory where the FPC sources for Ultibo core are installed:
 
-`cd C:\Ultibo\Core\fpc\3.2.2\source`
+`cd C:\Ultibo\Core\fpc\3.2.4\source`
 
 Set the path to include the Free Pascal compiler version used by Ultibo
 core:
 
-`set path=C:\Ultibo\Core\fpc\3.2.2\bin\i386-Win32`
+`set path=C:\Ultibo\Core\fpc\3.2.4\bin\i386-Win32`
 
 Delete any instances of fpmake.exe otherwise make will fail with an
 error (they will be recreated as part of the build):
@@ -90,23 +90,23 @@ error (they will be recreated as part of the build):
 
 Do a make distclean to remove files leftover after previous builds:
 
-`make distclean OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" FPC=C:/Ultibo/Core/fpc/3.2.2/bin/i386-win32/ppc386.exe`
+`make distclean OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" FPC=C:/Ultibo/Core/fpc/3.2.4/bin/i386-win32/ppc386.exe`
 
 Check for any errors and run make all to build the compiler, rtl and
 packages:
 
-`make all OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" FPC=C:/Ultibo/Core/fpc/3.2.2/bin/i386-win32/ppc386.exe`
+`make all OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" FPC=C:/Ultibo/Core/fpc/3.2.4/bin/i386-win32/ppc386.exe`
 
 If that was successful, run make crossinstall to install the new cross
 compiler, rtl and packages
 
-`make crossinstall BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a FPC=C:/Ultibo/Core/fpc/3.2.2/bin/i386-win32/ppc386.exe INSTALL_BASEDIR=C:/Ultibo/Core/fpc/3.2.2`
+`make crossinstall BINUTILSPREFIX=arm-ultibo- FPCOPT="-dFPC_ARMHF" CROSSOPT="-CpARMV7A -CfVFPV3 -CIARM -CaEABIHF -OoFASTMATH" OS_TARGET=ultibo CPU_TARGET=arm SUBARCH=armv7a FPC=C:/Ultibo/Core/fpc/3.2.4/bin/i386-win32/ppc386.exe INSTALL_BASEDIR=C:/Ultibo/Core/fpc/3.2.4`
 
 The cross install will place all of the rtl and package files in the
-folder C:\Ultibo\Core\fpc\3.2.2\units\arm-ultibo but since these build
+folder C:\Ultibo\Core\fpc\3.2.4\units\arm-ultibo but since these build
 instructions specify ARMV7A they will not be usable for Raspberry Pi A,
 B, A+, B+ and Zero. To resolve this delete the entire arm-ultibo folder
-in C:\Ultibo\Core\fpc\3.2.2\units and follow the instructions above to
+in C:\Ultibo\Core\fpc\3.2.4\units and follow the instructions above to
 rebuild the Ultibo RTL for both ARMv6 and ARMv7.
 
 ### Building Lazarus
@@ -134,7 +134,7 @@ the directory where Ultibo core is installed:
 Set the path to include the Free Pascal compiler version used by Ultibo
 core:
 
-`set path=C:\Ultibo\Core\fpc\3.2.2\bin\i386-Win32`
+`set path=C:\Ultibo\Core\fpc\3.2.4\bin\i386-Win32`
 
 Use make to build Lazarus and all the required components:
 
