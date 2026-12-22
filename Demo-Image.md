@@ -60,9 +60,9 @@ The demo image will be periodically updated to reflect new releases and
 highlight new features as they become available.
 
   
-Latest version of the demo image is 1.0.15
+Latest version of the demo image is 1.0.16
 
-*(Compiled using Ultibo core 2.6.001)*
+*(Compiled using Ultibo core 2.7.001)*
 
 ### What next?
 
