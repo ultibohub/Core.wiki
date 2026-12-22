@@ -98,7 +98,7 @@ Ultibo core also includes additional APIs that allow direct access to
 core functionality and support for specific hardware and protocols.
 
   
-[Unit Reference](https://ultibo.org/wiki/Unit_Reference) - Complete API reference for all Ultibo core units.
+[Pascal Unit Reference](https://ultibo.org/documentation/core/) - Complete Pascal API reference for Ultibo Core.
 
 [C/C++ API Reference](https://ultibo.org/documentation/api/) - Complete C/C++ API reference for Ultibo Core.
 
@@ -108,9 +108,9 @@ environment variables that can be passed on the command line.
 Even though the installer download provides everything needed to get
 started, some may want to build the Ultibo RTL, or even FPC and Lazarus
 from sources in order to customize the way things work. If you're a
-Linux or Mac user, we don't currently provide a package that includes
-our modifications to FPC or Lazarus however you should be able to build
-your own using our build instructions as a starting point.
+Mac user, we don't currently provide a package or installer script 
+that includes our modifications to FPC or Lazarus however you should
+be able to build your own using our build instructions as a starting point.
 
   
 [[Building from Source|Building-from-Source]] - How to rebuild
