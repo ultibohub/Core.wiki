@@ -146,7 +146,7 @@ issue.
 | System calls (SWI) |<span style="background-color: orange"> In progress | Medium | Moderate | Requires update of handler to support new model | [Platform](https://ultibo.org/wiki/Unit_Platform) |
 | Page tables |<span style="background-color: green"> Complete |  |  |  | [Platform](https://ultibo.org/wiki/Unit_Platform) |
 | Vector tables |<span style="background-color: green"> Complete |  |  |  | [Platform](https://ultibo.org/wiki/Unit_Platform) |
-| Shutdown restart |<span style="background-color: green"> Complete |  |  | Requires an interface to register shutdown handlers | [Platform](https://ultibo.org/wiki/Unit_Platform) |
+| Shutdown restart |<span style="background-color: green"> Complete |  |  |  | [Platform](https://ultibo.org/wiki/Unit_Platform) |
 | Devices |<span style="background-color: green"> Complete |  |  |  | [Devices](https://ultibo.org/wiki/Unit_Devices) |
 | Console |<span style="background-color: green"> Complete |  |  | Provides multiple text mode console windows including bitmap font and scrolling support | [Console](https://ultibo.org/wiki/Unit_Console) |
 | Fonts |<span style="background-color: green"> Complete |  |  | Selection of fonts available plus font tools | [Font](https://ultibo.org/wiki/Unit_Font) |
@@ -161,10 +161,10 @@ issue.
 | Locales |<span style="background-color: red"> Incomplete | Medium | Moderate | Some initial support APIs completed | [Locale](https://ultibo.org/wiki/Unit_Locale) |
 | Cryptography |<span style="background-color: orange"> In progress | High | Moderate |  | [Crypto](https://ultibo.org/wiki/Unit_Crypto) |
 | Static C libraries |<span style="background-color: green"> Complete |  |  | Includes Ultibo specific builds of libc.a and libm.a | [Syscalls](https://ultibo.org/wiki/Unit_Syscalls) |
-| Static C++ libraries |<span style="background-color: orange"> In progress | High | Moderate |  | [Syscalls](https://ultibo.org/wiki/Unit_Syscalls) |
+| Static C++ libraries |<span style="background-color: green"> Complete |  |  | Includes Ultibo specific build of libstdc++.a | [Syscalls](https://ultibo.org/wiki/Unit_Syscalls) |
 | POSIX threads |<span style="background-color: green"> Complete |  |  | Includes threads, mutexes, synchronization, condition variables and POSIX semaphores | [Syscalls](https://ultibo.org/wiki/Unit_Syscalls) |
 | Dynamic libraries |<span style="background-color: orange"> In progress | High | Moderate | Includes support for loading .so and .dll files at run time |  |
-| Debugging |<span style="background-color: red"> Incomplete | High | Moderate | Source level debugging support via QEMU |  |
+| Debugging |<span style="background-color: red"> Incomplete | High | Moderate | Source level debugging support via QEMU or GDB |  |
 | Device tree |<span style="background-color: green"> Complete |  |  | Includes boot support, entry lookup, enumeration and decode | [DeviceTree](https://ultibo.org/wiki/Unit_DeviceTree) |
 
 ### Device support
